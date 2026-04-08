@@ -1,0 +1,906 @@
+{
+  "gaps": [
+    {
+      "id": "GAP-0000-CODE_MARKER",
+      "type": "code_marker",
+      "severity": "medium",
+      "message": "Code marker found: unknown",
+      "file_path": "P:\\packages\\debugRCA\\skill\\hooks\\hook_error_rca.py",
+      "line_number": 1019,
+      "source": "CodeMarkerScanner",
+      "timestamp": "2026-03-25T19:41:00.425160",
+      "metadata": {
+        "marker_type": "unknown"
+      },
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-d86623a0",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from cks.unified import CKS  # noqa: F401",
+      "file_path": "tests\\test_cks_integration.py",
+      "line_number": 51,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425283",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-98506607",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from cks.unified import VALID_ENTRY_TYPES  # noqa: F401",
+      "file_path": "tests\\test_cks_integration.py",
+      "line_number": 71,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425287",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-b76ae82f",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from debug_rca.config import get_local_only_mode  # noqa: F401",
+      "file_path": "tests\\test_config.py",
+      "line_number": 180,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425289",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-8e52b6a4",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from debug_rca.config import is_saturation_disabled  # noqa: F401",
+      "file_path": "tests\\test_config.py",
+      "line_number": 211,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425291",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-c35ed107",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from debug_rca.config import get_state_dir  # noqa: F401",
+      "file_path": "tests\\test_config.py",
+      "line_number": 243,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425292",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-26fc3594",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from debug_rca import config  # noqa: F401",
+      "file_path": "tests\\test_config.py",
+      "line_number": 274,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425293",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-77a5b881",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from debug_rca.config import get_saturation_threshold  # noqa: F401",
+      "file_path": "tests\\test_config.py",
+      "line_number": 293,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425295",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-73902245",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from debug_rca.config import get_saturation_threshold  # noqa: F401",
+      "file_path": "tests\\test_evidence_saturation.py",
+      "line_number": 462,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425296",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-a0de2163",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from debug_rca import __version__  # noqa: F401",
+      "file_path": "tests\\test_infrastructure.py",
+      "line_number": 88,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425298",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-ab0b8e29",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from debug_rca.evidence_saturation import EvidenceSaturationDetector  # noqa: F401",
+      "file_path": "tests\\test_infrastructure.py",
+      "line_number": 101,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425299",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-b1a748e0",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from debug_rca.phase_state_manager import PhaseStateManager  # noqa: F401",
+      "file_path": "tests\\test_infrastructure.py",
+      "line_number": 114,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425300",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-06f6f2a3",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from debug_rca.hypothesis_scorer import HypothesisScorer  # noqa: F401",
+      "file_path": "tests\\test_infrastructure.py",
+      "line_number": 127,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425301",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-f277bdd7",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: from debug_rca.local_tool_adapter import LocalToolAdapter  # noqa: F401",
+      "file_path": "tests\\test_local_fallback.py",
+      "line_number": 439,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425303",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-f281f346",
+      "type": "import_issue",
+      "severity": "low",
+      "message": "Import or type issue: )  # noqa: F401",
+      "file_path": "tests\\test_local_fallback.py",
+      "line_number": 478,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425304",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-4cd1ba8e",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for cks_integration.py",
+      "file_path": "hooks\\cks_integration.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425305",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-6ebc3da3",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for hook_error_rca.py",
+      "file_path": "hooks\\hook_error_rca.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425307",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-bd08c276",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for hook_path_utils.py",
+      "file_path": "hooks\\hook_path_utils.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425308",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-d9d83a8d",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for pattern_extractor.py",
+      "file_path": "hooks\\pattern_extractor.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425309",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-3e02b841",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for PostToolUse_rca_action_tracker.py",
+      "file_path": "hooks\\PostToolUse_rca_action_tracker.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425310",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-e218d638",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for PostToolUse_rca_init.py",
+      "file_path": "hooks\\PostToolUse_rca_init.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425311",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-cea27430",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for PostToolUse_rca_phase_tracker.py",
+      "file_path": "hooks\\PostToolUse_rca_phase_tracker.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425313",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-821235a5",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for PostToolUse_rca_research_storage.py",
+      "file_path": "hooks\\PostToolUse_rca_research_storage.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425314",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-4686e0ff",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for PostToolUse_rca_search_validator.py",
+      "file_path": "hooks\\PostToolUse_rca_search_validator.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425315",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-2ededeee",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for SessionEnd_rca_cleanup.py",
+      "file_path": "hooks\\SessionEnd_rca_cleanup.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425316",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-8762e478",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for StopHook_rca_enforcement.py",
+      "file_path": "hooks\\StopHook_rca_enforcement.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425317",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-e60b97a6",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for session_preflight.py",
+      "file_path": "scripts\\session_preflight.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425319",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-4b3b00c3",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for inspect_runtime_state.py",
+      "file_path": "tools\\inspect_runtime_state.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425320",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-3fa97d77",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for priority_inference.py",
+      "file_path": "tools\\priority_inference.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425321",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-5deca04b",
+      "type": "missing_test",
+      "severity": "high",
+      "message": "No test file found for show_skill_invocations.py",
+      "file_path": "tools\\show_skill_invocations.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425322",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    },
+    {
+      "id": "GAP-b60d9c91",
+      "type": "missing_docs",
+      "severity": "medium",
+      "message": "Module missing docstring: session_preflight.py",
+      "file_path": "scripts\\session_preflight.py",
+      "line_number": 1,
+      "source": "GapFinderSubagent",
+      "timestamp": "2026-03-25T19:41:00.425323",
+      "metadata": {},
+      "confidence": 0.8,
+      "effort_estimate_minutes": 5,
+      "theme": null,
+      "recurrence_count": 1
+    }
+  ],
+  "total_gap_count": 31,
+  "critical_count": 0,
+  "high_count": 15,
+  "medium_count": 2,
+  "low_count": 14,
+  "timestamp": "2026-03-25T19:41:01.254325",
+  "metadata": {
+    "timestamp": "2026-03-25T19:40:59.998676",
+    "project_root": "P:\\packages\\debugRCA\\skill",
+    "terminal_id": "b7846734bec6",
+    "viability_check": {
+      "is_viable": true,
+      "failure_reason": null
+    },
+    "git_context": {
+      "branch": "main",
+      "branch_display": "main",
+      "is_detached": false,
+      "is_worktree": false,
+      "worktree_count": 1,
+      "error": null
+    },
+    "subagent_results": {
+      "gap_finder": [
+        {
+          "id": "GAP-d86623a0",
+          "type": "import_issue",
+          "message": "Import or type issue: from cks.unified import CKS  # noqa: F401",
+          "file_path": "tests\\test_cks_integration.py",
+          "line_number": 51,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from cks.unified import CKS  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-98506607",
+          "type": "import_issue",
+          "message": "Import or type issue: from cks.unified import VALID_ENTRY_TYPES  # noqa: F401",
+          "file_path": "tests\\test_cks_integration.py",
+          "line_number": 71,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from cks.unified import VALID_ENTRY_TYPES  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-b76ae82f",
+          "type": "import_issue",
+          "message": "Import or type issue: from debug_rca.config import get_local_only_mode  # noqa: F401",
+          "file_path": "tests\\test_config.py",
+          "line_number": 180,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from debug_rca.config import get_local_only_mode  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-8e52b6a4",
+          "type": "import_issue",
+          "message": "Import or type issue: from debug_rca.config import is_saturation_disabled  # noqa: F401",
+          "file_path": "tests\\test_config.py",
+          "line_number": 211,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from debug_rca.config import is_saturation_disabled  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-c35ed107",
+          "type": "import_issue",
+          "message": "Import or type issue: from debug_rca.config import get_state_dir  # noqa: F401",
+          "file_path": "tests\\test_config.py",
+          "line_number": 243,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from debug_rca.config import get_state_dir  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-26fc3594",
+          "type": "import_issue",
+          "message": "Import or type issue: from debug_rca import config  # noqa: F401",
+          "file_path": "tests\\test_config.py",
+          "line_number": 274,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from debug_rca import config  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-77a5b881",
+          "type": "import_issue",
+          "message": "Import or type issue: from debug_rca.config import get_saturation_threshold  # noqa: F401",
+          "file_path": "tests\\test_config.py",
+          "line_number": 293,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from debug_rca.config import get_saturation_threshold  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-73902245",
+          "type": "import_issue",
+          "message": "Import or type issue: from debug_rca.config import get_saturation_threshold  # noqa: F401",
+          "file_path": "tests\\test_evidence_saturation.py",
+          "line_number": 462,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from debug_rca.config import get_saturation_threshold  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-a0de2163",
+          "type": "import_issue",
+          "message": "Import or type issue: from debug_rca import __version__  # noqa: F401",
+          "file_path": "tests\\test_infrastructure.py",
+          "line_number": 88,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from debug_rca import __version__  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-ab0b8e29",
+          "type": "import_issue",
+          "message": "Import or type issue: from debug_rca.evidence_saturation import EvidenceSaturationDetector  # noqa: F401",
+          "file_path": "tests\\test_infrastructure.py",
+          "line_number": 101,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from debug_rca.evidence_saturation import EvidenceSaturationDetector  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-b1a748e0",
+          "type": "import_issue",
+          "message": "Import or type issue: from debug_rca.phase_state_manager import PhaseStateManager  # noqa: F401",
+          "file_path": "tests\\test_infrastructure.py",
+          "line_number": 114,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from debug_rca.phase_state_manager import PhaseStateManager  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-06f6f2a3",
+          "type": "import_issue",
+          "message": "Import or type issue: from debug_rca.hypothesis_scorer import HypothesisScorer  # noqa: F401",
+          "file_path": "tests\\test_infrastructure.py",
+          "line_number": 127,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from debug_rca.hypothesis_scorer import HypothesisScorer  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-f277bdd7",
+          "type": "import_issue",
+          "message": "Import or type issue: from debug_rca.local_tool_adapter import LocalToolAdapter  # noqa: F401",
+          "file_path": "tests\\test_local_fallback.py",
+          "line_number": 439,
+          "severity": "low",
+          "metadata": {
+            "matched_text": "from debug_rca.local_tool_adapter import LocalToolAdapter  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-f281f346",
+          "type": "import_issue",
+          "message": "Import or type issue: )  # noqa: F401",
+          "file_path": "tests\\test_local_fallback.py",
+          "line_number": 478,
+          "severity": "low",
+          "metadata": {
+            "matched_text": ")  # noqa: F401"
+          }
+        },
+        {
+          "id": "GAP-4cd1ba8e",
+          "type": "missing_test",
+          "message": "No test file found for cks_integration.py",
+          "file_path": "hooks\\cks_integration.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-6ebc3da3",
+          "type": "missing_test",
+          "message": "No test file found for hook_error_rca.py",
+          "file_path": "hooks\\hook_error_rca.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-bd08c276",
+          "type": "missing_test",
+          "message": "No test file found for hook_path_utils.py",
+          "file_path": "hooks\\hook_path_utils.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-d9d83a8d",
+          "type": "missing_test",
+          "message": "No test file found for pattern_extractor.py",
+          "file_path": "hooks\\pattern_extractor.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-3e02b841",
+          "type": "missing_test",
+          "message": "No test file found for PostToolUse_rca_action_tracker.py",
+          "file_path": "hooks\\PostToolUse_rca_action_tracker.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-e218d638",
+          "type": "missing_test",
+          "message": "No test file found for PostToolUse_rca_init.py",
+          "file_path": "hooks\\PostToolUse_rca_init.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-cea27430",
+          "type": "missing_test",
+          "message": "No test file found for PostToolUse_rca_phase_tracker.py",
+          "file_path": "hooks\\PostToolUse_rca_phase_tracker.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-821235a5",
+          "type": "missing_test",
+          "message": "No test file found for PostToolUse_rca_research_storage.py",
+          "file_path": "hooks\\PostToolUse_rca_research_storage.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-4686e0ff",
+          "type": "missing_test",
+          "message": "No test file found for PostToolUse_rca_search_validator.py",
+          "file_path": "hooks\\PostToolUse_rca_search_validator.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-2ededeee",
+          "type": "missing_test",
+          "message": "No test file found for SessionEnd_rca_cleanup.py",
+          "file_path": "hooks\\SessionEnd_rca_cleanup.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-8762e478",
+          "type": "missing_test",
+          "message": "No test file found for StopHook_rca_enforcement.py",
+          "file_path": "hooks\\StopHook_rca_enforcement.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-e60b97a6",
+          "type": "missing_test",
+          "message": "No test file found for session_preflight.py",
+          "file_path": "scripts\\session_preflight.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-4b3b00c3",
+          "type": "missing_test",
+          "message": "No test file found for inspect_runtime_state.py",
+          "file_path": "tools\\inspect_runtime_state.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-3fa97d77",
+          "type": "missing_test",
+          "message": "No test file found for priority_inference.py",
+          "file_path": "tools\\priority_inference.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-5deca04b",
+          "type": "missing_test",
+          "message": "No test file found for show_skill_invocations.py",
+          "file_path": "tools\\show_skill_invocations.py",
+          "line_number": 1,
+          "severity": "high",
+          "metadata": {}
+        },
+        {
+          "id": "GAP-b60d9c91",
+          "type": "missing_docs",
+          "message": "Module missing docstring: session_preflight.py",
+          "file_path": "scripts\\session_preflight.py",
+          "line_number": 1,
+          "severity": "medium",
+          "metadata": {}
+        }
+      ]
+    },
+    "health_report": {
+      "overall_score": 0.89,
+      "status": "healthy",
+      "metrics": [
+        {
+          "name": "test_coverage",
+          "score": 1.0,
+          "weight": 0.3,
+          "description": "Test coverage ratio",
+          "details": {
+            "source_files": 15,
+            "test_files": 56,
+            "ratio": 3.73
+          }
+        },
+        {
+          "name": "documentation",
+          "score": 0.9333333333333333,
+          "weight": 0.2,
+          "description": "Documentation coverage",
+          "details": {
+            "source_files": 15,
+            "documented": 14,
+            "ratio": 0.93
+          }
+        },
+        {
+          "name": "dependencies",
+          "score": 0.5,
+          "weight": 0.2,
+          "description": "Dependency management health",
+          "details": {
+            "has_requirements": false,
+            "declared_packages": 0,
+            "installed_packages": 606
+          }
+        },
+        {
+          "name": "code_quality",
+          "score": 1.0,
+          "weight": 0.3,
+          "description": "Code quality (fewer TODO/HACK markers)",
+          "details": {
+            "files_scanned": 47,
+            "todo_count": 0,
+            "hack_count": 0,
+            "fixme_count": 0,
+            "xxx_count": 0,
+            "type_ignore_count": 0,
+            "total_markers": 0
+          }
+        }
+      ],
+      "timestamp": "2026-03-25T19:41:01.174379"
+    }
+  },
+  "health_report": {
+    "overall_score": 0.89,
+    "status": "healthy",
+    "metrics": [
+      {
+        "name": "test_coverage",
+        "score": 1.0,
+        "weight": 0.3,
+        "description": "Test coverage ratio",
+        "details": {
+          "source_files": 15,
+          "test_files": 56,
+          "ratio": 3.73
+        }
+      },
+      {
+        "name": "documentation",
+        "score": 0.9333333333333333,
+        "weight": 0.2,
+        "description": "Documentation coverage",
+        "details": {
+          "source_files": 15,
+          "documented": 14,
+          "ratio": 0.93
+        }
+      },
+      {
+        "name": "dependencies",
+        "score": 0.5,
+        "weight": 0.2,
+        "description": "Dependency management health",
+        "details": {
+          "has_requirements": false,
+          "declared_packages": 0,
+          "installed_packages": 606
+        }
+      },
+      {
+        "name": "code_quality",
+        "score": 1.0,
+        "weight": 0.3,
+        "description": "Code quality (fewer TODO/HACK markers)",
+        "details": {
+          "files_scanned": 47,
+          "todo_count": 0,
+          "hack_count": 0,
+          "fixme_count": 0,
+          "xxx_count": 0,
+          "type_ignore_count": 0,
+          "total_markers": 0
+        }
+      }
+    ],
+    "timestamp": "2026-03-25T19:41:01.174379"
+  }
+}
